@@ -77,12 +77,6 @@ magma codes/GF4_209_10_140.magma
 It builds the code and prints its dimension and minimum distance; the expected values are in the
 comment just above the file's last line.
 
-## How this work was done
-
-The codes were found and checked by AI agents (Claude, by Anthropic), which wrote and ran the
-search and verification programs under the author's direction. Those programs are not part of
-this release.
-
 ## License and citation
 
 The codes and this text are licensed under CC BY 4.0 (see [`LICENSE`](LICENSE)). The release
@@ -94,3 +88,8 @@ version. If you use the codes, please cite them; [`CITATION.cff`](CITATION.cff) 
 ## Acknowledgement
 
 The codes are measured against the tables that Markus Grassl maintains at codetables.de.
+
+## Use of AI
+
+The codes were found and checked with programs that Claude (Anthropic) wrote and ran under the
+author's direction. Those programs are not part of this release.
